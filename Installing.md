@@ -34,7 +34,6 @@ pip install -r requirements.txt
 ```
 
 ### MariaDB
-#### Install
 Follow [these instructions](https://www.mariadbtutorial.com/getting-started/install-mariadb/) to install MariaDB on Windows
 #### Create user and grant privileges
 Navigate to MariaDB bin directory
