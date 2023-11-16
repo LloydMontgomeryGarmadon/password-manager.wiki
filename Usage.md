@@ -1,4 +1,3 @@
-### Usage
 ```
 python main.py -h
 usage: main.py [-h] [-s NAME] [-u URL] [-e EMAIL] [-l LOGIN] [--length LENGTH] [-c] option
